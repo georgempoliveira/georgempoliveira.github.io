@@ -52,10 +52,11 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:4p
 
 /* seletor de idioma */
 .head{position:relative}
-.lang{position:absolute;top:clamp(36px,7vh,72px);right:0;display:flex;align-items:center;gap:2px;font-size:14px;font-weight:600;color:var(--muted);background:var(--bg);padding:2px 0 2px 6px;border-radius:8px}
-.lang button{min-width:44px;min-height:44px;padding:0 8px;border:0;border-radius:8px;background:transparent;color:var(--muted);font:inherit;cursor:pointer}
-.lang button[aria-pressed="true"]{background:#000;color:#fff}
-@media(hover:hover){.lang button[aria-pressed="false"]:hover{color:var(--ink)}}
+.lang{position:absolute;top:clamp(36px,7vh,72px);right:-8px;display:flex;align-items:center;gap:0;font-size:12px;font-weight:500;letter-spacing:.04em;color:#B5B5B5}
+.lang span{color:#C8C8C8}
+.lang button{min-width:36px;min-height:44px;padding:0 6px;border:0;background:transparent;color:#8F8F8F;font:inherit;letter-spacing:inherit;cursor:pointer;transition:color .2s}
+.lang button[aria-pressed="true"]{color:var(--ink);font-weight:600}
+@media(hover:hover){.lang button[aria-pressed="false"]:hover{color:var(--muted)}}
 .lang button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 @media(max-width:600px){.lang{top:max(28px,env(safe-area-inset-top))}}
 
